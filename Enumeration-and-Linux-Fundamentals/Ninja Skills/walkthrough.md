@@ -96,6 +96,11 @@ Reviewing permissions with `ls -l`, the relevant part of a permission string lik
 In Linux permissions, the last three characters represent permissions for others, users who are neither the owner nor members of the file's group. An `x` in that section means the file is executable by everyone on the system.
 <img width="836" height="69" alt="image" src="https://github.com/user-attachments/assets/78489de2-4f66-40b4-92bc-5aed8919b515" />
 
+## Defense / Remediation
+
+- **Apply least-privilege file permissions** so enumeration cannot read sensitive files.
+- **Do not leave sensitive data in world-readable locations;** audit your own filesystem with `find` and permission checks before an attacker does.
+
 ## Lessons Learned
 - **find with logical operators scales.** One command located a dozen scattered files system-wide, and chaining `-exec` onto it turned location into inspection in a single pass.
 - **Absence is a signal.** The one file `find` could not reach (`bny0`) turned out to be the answer to the line-count question. A gap in results is information, not just noise.

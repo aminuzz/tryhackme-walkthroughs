@@ -137,6 +137,11 @@ Running the documented command spawned a root shell and gave up the flag:
 ## Flag Capture
 Both flags were recovered: the user flag after escalating to jake via the cron-job SSH-key injection, and the root flag after abusing the passwordless `sudo apt-get` misconfiguration to spawn a root shell.
 
+## Defense / Remediation
+
+- **Encrypt all traffic (HTTPS/SSH)** so a packet capture cannot harvest plaintext credentials.
+- **Protect root cron scripts;** a root cron calling a world-writable script is a direct privilege escalation. Set correct ownership and permissions.
+
 ## Lessons Learned
 - **Packet captures are credential goldmines.** The entire foothold came from a pcap left in a mail directory. A single plaintext `POST` to `/login.php` handed over working credentials, a reminder of why HTTP (versus HTTPS) is dangerous.
 - **Read the full request, not just the body.** The credentials were in the POST body, but the `Host` header is what revealed the hidden virtual host that those credentials actually unlocked.

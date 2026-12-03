@@ -115,6 +115,12 @@ With the new rule in place, running `su` under sudo granted a root shell and the
 ## Flag Capture
 Both flags were recovered: the user flag after logging in as `deku` with the steganography-recovered credentials, and the root flag after abusing the `eval` in the root-run `feedback.sh` to append a passwordless sudoers rule and switch to root.
 
+## Defense / Remediation
+
+- **Sanitize and parameterize input to prevent command injection.** Never pass user-supplied data to a shell.
+- **Do not treat steganography as protection.** Data hidden in an image with steghide is recoverable; strip metadata and never embed secrets.
+- **Avoid `eval` on user-influenced data in root scripts,** and lock down sudo.
+
 ## Lessons Learned
 - **Recursive enumeration finds what shallow scans miss.** `gobuster` stalled at `assets`, but `feroxbuster` recursed into it and found `assets/index.php`, the entire foothold.
 - **Unsanitized parameters are remote code execution.** A page that passes `cmd` straight to the shell is a web shell, whether intended or left in by mistake. Probing for hidden parameters is worth the effort.

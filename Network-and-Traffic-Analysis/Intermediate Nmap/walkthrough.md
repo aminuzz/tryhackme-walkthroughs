@@ -45,6 +45,11 @@ Looking through the home directory, a `user` directory contained the flag:
 <img width="580" height="409" alt="image" src="https://github.com/user-attachments/assets/b69330ad-1642-425a-991d-296bda3b17ec" />
 
 
+## Defense / Remediation
+
+- **Reduce attack surface.** Close unused ports, firewall services, and expose only what is necessary.
+- **Detect and slow scanning** with an IDS/IPS, connection rate-limiting, and logging of probe attempts.
+
 ## Lessons Learned
 - **Scan every port.** The credentials lived on port 31337, far outside the default top-1000 range. Running `-p-` is the difference between finding the foothold and missing it entirely.
 - **Read the full scan output.** The answer was handed over in the scan results; the work was noticing it, not exploiting anything.

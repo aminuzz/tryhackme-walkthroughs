@@ -65,6 +65,12 @@ For questions like this, a password is often hardcoded somewhere in the page, so
 
 The assumption was correct. The password was left in the source: pennYDr0pper.!
 
+## Defense / Remediation
+
+- **Strip EXIF and metadata from images before publishing;** GPS coordinates and device details leak directly.
+- **Compartmentalize online identities.** Reused usernames and avatars let an investigator pivot across platforms.
+- **Be aware that BSSIDs geolocate you** (via services like WiGLE); avoid leaking network identifiers.
+
 ## Lessons Learned
 - **Metadata is a starting pistol.** A single username pulled from the image's EXIF data with `exiftool` was the pivot point for the entire investigation.
 - **Cross-referencing accelerates everything.** The same username tied together X, GitHub, a blog, and WiGLE. Reusing one identifier across platforms is how a full profile gets built so quickly.

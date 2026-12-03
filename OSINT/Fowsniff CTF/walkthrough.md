@@ -92,6 +92,12 @@ With the root shell obtained on reconnection, the root flag was read:
 
 <img width="1916" height="919" alt="image" src="https://github.com/user-attachments/assets/f59c3e15-14bc-40a8-83d0-d2c0047ad3a0" />
 
+## Defense / Remediation
+
+- **Rotate credentials after any breach or leak,** enforce MFA, and never reuse passwords across services.
+- **Do not run deprecated plaintext protocols;** POP3 without TLS exposes mail and credentials.
+- **Ensure MOTD update scripts (`/etc/update-motd.d/`) are not writable by non-root users,** which is the privilege-escalation path here.
+
 ## Lessons Learned
 - **Breach data is OSINT.** The entire foothold came from a public GitHub repository of leaked credentials that the website hinted at. Following the clue to its source is the core skill this room teaches.
 - **Spray recovered credentials against live services.** Cracked hashes are only useful once validated. A POP3 brute-force identified which single credential pair actually worked.

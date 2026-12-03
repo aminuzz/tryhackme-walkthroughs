@@ -156,6 +156,12 @@ As with Question 2, `hash-identifier` was inconclusive, so after some trial and 
 ![Screenshot-19](images/s.png)
 ![Screenshot-20](images/Screenshot%202026-03-14%20141609.png)
 
+## Defense / Remediation
+
+- **Use slow, salted hashing algorithms** (bcrypt, Argon2, scrypt), never raw MD5 or SHA-1, so wordlist and rainbow-table attacks become infeasible.
+- **Enforce long, unique passwords and MFA;** a strong password defeats rockyou-style wordlist attacks.
+- **Never store or transmit unsalted fast hashes.**
+
 ## Lessons Learned
 - **Hash identification is the important first step.** Tools like `hashid` and `hash-identifier` narrow down the possible algorithms by analyzing the hash's format and structure. They only provide likely matches, however, so testing multiple formats is sometimes necessary.
 - **Different algorithms require different cracking strategies.** Simpler hashes such as MD5, SHA-1, and SHA-256 often fall quickly to common wordlists like `rockyou.txt`, while stronger algorithms like bcrypt (Blowfish) are intentionally designed to slow brute-force attacks.

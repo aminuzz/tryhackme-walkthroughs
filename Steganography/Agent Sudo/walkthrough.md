@@ -137,6 +137,12 @@ Running the exploit returned a root shell and the root flag:
 ## Flag Capture
 Both flags were recovered: the user flag after logging in as `james` with the SSH credentials recovered via steganography, and the root flag after exploiting CVE-2019-14287 (`sudo -u#-1`) to bypass the "except root" restriction and spawn a root shell.
 
+## Defense / Remediation
+
+- **Patch sudo to fix CVE-2019-14287.** The bypass abuses a `Runas` spec allowing all users except root; audit sudoers Runas aliases and avoid `ALL, !root` patterns.
+- **Disable anonymous FTP** and do not hide credentials in images.
+- **Enforce strong passphrases;** a weak steghide passphrase is crackable.
+
 ## Lessons Learned
 - **Not all FTP servers allow anonymous login, so enumerate before assuming.** Earlier rooms like Bounty Hacker had anonymous FTP wide open, but here it was locked down. Trying it and moving on quickly is the right habit.
 - **Read the webpage carefully before reaching for tools.** The landing page told us exactly what to do: change the User-Agent header. Recognizing that clue saved time that would have gone to directory fuzzing.

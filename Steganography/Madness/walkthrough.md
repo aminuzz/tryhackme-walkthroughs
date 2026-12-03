@@ -117,6 +117,11 @@ I downloaded the public exploit for this version, transferred the script to the 
 ## Flag Capture
 Both flags were recovered: the user flag after solving the image, parameter, cipher, and steganography chain to log in, and the root flag after exploiting the SUID `screen 4.5.0` binary.
 
+## Defense / Remediation
+
+- **Patch GNU Screen** (the 4.5.0 SUID vulnerability) and remove unnecessary SUID bits with regular audits (`find / -perm -4000`).
+- **Do not rely on steganography to protect secrets;** hidden data is recoverable.
+
 ## Lessons Learned
 - **Always inspect images at the byte level.** A file that will not open is suspicious. Checking the hexdump with `xxd` and comparing against known file signatures revealed a JPEG disguised as a broken PNG.
 - **A missing or wrong magic byte is often deliberate.** The altered signature and missing IHDR chunk were intentional, and repairing them unlocked the hidden directory.

@@ -73,6 +73,12 @@ Following that technique produced a root shell, and from there the root flag:
 ## Flag Capture
 Both flags were recovered: the user flag from `holt`'s home directory, and the root flag after escalating via the Nano sudo misconfiguration.
 
+## Defense / Remediation
+
+- **Disable anonymous FTP** and do not hide credentials in images.
+- **Stop SSH brute force.** Enforce strong passwords, prefer key-based authentication, and rate-limit with fail2ban so a Hydra attack fails.
+- **Lock down sudo** to avoid editor and pager shell escapes.
+
 ## Lessons Learned
 - **Always start with proper enumeration.** Open ports and exposed services (FTP, HTTP, SSH) laid out the entire attack path before any exploitation began.
 - **Anonymous FTP leaks context.** Even when a file is not the key itself, `note_to_jake.txt` surfaced another valid username, the kind of detail that matters on larger engagements.

@@ -82,6 +82,12 @@ sudo tar -cf /dev/null /dev/null --checkpoint=1 --checkpoint-action=exec=/bin/sh
 ## Flag Capture
 Both flags were recovered: the user flag after the `hydra`/SSH login as `lin`, and the root flag once the `tar` sudo misconfiguration was abused to spawn a root shell.
 
+## Defense / Remediation
+
+- **Disable anonymous FTP** and do not store credentials in readable files.
+- **Do not grant sudo on interpreters like `python`;** they allow a trivial shell escape. Scope sudo to specific commands.
+- **Fix authentication logic** to prevent login bypass.
+
 ## Lessons Learned
 - **Enumerate every service, not just the web server.** The website was a complete dead end; the real foothold came from the FTP server. Checking each open port the `nmap` scan reported is what surfaced the anonymous FTP access.
 - **Anonymous FTP is a feature; exposed files are the flaw.** Anonymous login is not a vulnerability by itself. The actual weakness was a security misconfiguration: sensitive files left readable in the anonymous-accessible directory.
