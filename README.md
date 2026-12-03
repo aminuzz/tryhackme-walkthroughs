@@ -30,6 +30,7 @@ Rooms where the foothold comes through a web application: file-upload bypasses, 
 | [Neighbor](Web-Exploitation/Neighbor/walkthrough.md) | Easy | Broken access control via parameter manipulation |
 | [TakeOver](Web-Exploitation/TakeOver/walkthrough.md) | Easy | Subdomain enumeration and discovery |
 | [Wgel CTF](Web-Exploitation/Wgel%20CTF/walkthrough.md) | Easy | Exposed SSH key via recursive web enum, sudo wget file read/write, /etc/passwd overwrite to root |
+| [Mustacchio](Web-Exploitation/Mustacchio/walkthrough.md) | Easy | Backup-file hash crack, XXE file disclosure of SSH key, SUID binary PATH hijacking to root |
 
 ## CVE and Remote Code Execution
 Rooms built around a specific named vulnerability leading to remote code execution.
