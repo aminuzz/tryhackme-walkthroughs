@@ -11,6 +11,7 @@ A collection of detailed walkthroughs for TryHackMe rooms I have completed, orga
 - [Network and Traffic Analysis](#network-and-traffic-analysis)
 - [Enumeration and Linux Fundamentals](#enumeration-and-linux-fundamentals)
 - [Password and Hash Cracking](#password-and-hash-cracking)
+- [Phishing Analysis](#phishing-analysis)
 
 ---
 
@@ -88,6 +89,13 @@ Rooms focused on identifying and cracking hashes.
 | Room | Difficulty | Key Techniques |
 |------|------------|----------------|
 | [Crack the Hash](Password-and-Hash-Cracking/Crack%20the%20Hash/walkthrough.md) | Easy | Hash identification, wordlist attacks with hashcat and John the Ripper |
+
+## Phishing Analysis
+Blue-team rooms centered on analyzing phishing emails: header forensics, sender spoofing, SPF/DMARC, and malicious attachments.
+
+| Room | Difficulty | Key Techniques |
+|------|------------|----------------|
+| [The Greenholt Phish](Phishing-Analysis/The%20Greenholt%20Phish/walkthrough.md) | Easy | BEC email header analysis, Reply-To spoofing, SPF/DMARC inspection, attachment hashing and file-type analysis |
 
 ---
 
