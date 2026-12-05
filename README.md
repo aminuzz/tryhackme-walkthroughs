@@ -63,6 +63,7 @@ Rooms solved by gathering and correlating open-source intelligence.
 |------|------------|----------------|
 | [OhSINT](OSINT/OhSINT/walkthrough.md) | Easy | EXIF metadata, cross-platform pivoting, WiGLE BSSID lookup |
 | [Fowsniff CTF](OSINT/Fowsniff%20CTF/walkthrough.md) | Easy | OSINT credential discovery, POP3 mail, MOTD privilege escalation |
+| [Sakura Dojo](OSINT/Sakura%20Dojo/walkthrough.md) | Easy | Metadata and PGP pivoting, username correlation, blockchain tracing, photo geolocation |
 
 ## Network and Traffic Analysis
 Rooms centered on packet capture analysis and network scanning.
