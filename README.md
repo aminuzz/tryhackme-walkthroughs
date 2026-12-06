@@ -35,6 +35,7 @@ Rooms where the foothold comes through a web application: file-upload bypasses, 
 | [Chill Hack](Web-Exploitation/Chill%20Hack/walkthrough.md) | Easy | Command-injection filter bypass, sudo script abuse, steganography credential recovery, docker group to root |
 | [Overpass](Web-Exploitation/Overpass/walkthrough.md) | Easy | Client-side auth bypass via forged cookie, SSH key cracking, writable /etc/hosts + root cron to root |
 | [Thompson](Web-Exploitation/Thompson/walkthrough.md) | Easy | Tomcat Manager default credentials, WAR reverse shell, writable root-cron script privilege escalation |
+| [Plotted TMS](Web-Exploitation/Plotted%20TMS/walkthrough.md) | Easy | SQLi auth bypass + unrestricted file upload RCE (Exploit-DB 50221), writable-directory cron hijack, doas openssl file-read to root |
 
 ## CVE and Remote Code Execution
 Rooms built around a specific named vulnerability leading to remote code execution.
