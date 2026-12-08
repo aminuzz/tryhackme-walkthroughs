@@ -92,6 +92,7 @@ Rooms focused on identifying and cracking hashes.
 | Room | Difficulty | Key Techniques |
 |------|------------|----------------|
 | [Crack the Hash](Password-and-Hash-Cracking/Crack%20the%20Hash/walkthrough.md) | Easy | Hash identification, wordlist attacks with hashcat and John the Ripper |
+| [Brute It](Password-and-Hash-Cracking/Brute%20It/walkthrough.md) | Easy | hydra HTTP-form brute force, SSH key passphrase crack (ssh2john), sudo /bin/cat shadow crack to root |
 
 ## Phishing Analysis
 Blue-team rooms centered on analyzing phishing emails: header forensics, sender spoofing, SPF/DMARC, and malicious attachments.
