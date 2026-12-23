@@ -38,6 +38,7 @@ Rooms where the foothold comes through a web application: file-upload bypasses, 
 | [Plotted TMS](Web-Exploitation/Plotted%20TMS/walkthrough.md) | Easy | SQLi auth bypass + unrestricted file upload RCE (Exploit-DB 50221), writable-directory cron hijack, doas openssl file-read to root |
 | [mKingdom](Web-Exploitation/mKingdom/walkthrough.md) | Easy | Concrete5 default-creds + file-upload RCE (CVE-2020-24986 class), credential reuse user pivots, writable /etc/hosts + root curl\|bash cron to SUID bash |
 | [Gallery](Web-Exploitation/Gallery/walkthrough.md) | Easy | SQLi auth bypass + avatar `.php` upload RCE (Simple Image Gallery, CVE-2023-27040 / Exploit-DB 50214), readable home backup leaks password via .bash_history, sudo script + nano GTFOBins to root |
+| [ColddBox](Web-Exploitation/ColddBox/walkthrough.md) | Easy | WordPress user enum + wpscan password brute force, theme-editor `404.php` reverse shell, wp-config credential reuse to user, sudo vim GTFOBins to root |
 
 ## CVE and Remote Code Execution
 Rooms built around a specific named vulnerability leading to remote code execution.
