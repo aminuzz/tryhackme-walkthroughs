@@ -41,6 +41,7 @@ Rooms where the foothold comes through a web application: file-upload bypasses, 
 | [ColddBox](Web-Exploitation/ColddBox/walkthrough.md) | Easy | WordPress user enum + wpscan password brute force, theme-editor `404.php` reverse shell, wp-config credential reuse to user, sudo vim GTFOBins to root |
 | [IDE](Web-Exploitation/IDE/walkthrough.md) | Easy | Anonymous FTP username leak, Codiad 2.8.4 authenticated RCE (CVE-2018-14009, Exploit-DB 49705), `.bash_history` credential reuse to user, writable systemd service file + sudo restart to root |
 | [Year of the Rabbit](Web-Exploitation/Year%20of%20the%20Rabbit/walkthrough.md) | Easy | CSS-comment breadcrumb, Burp-revealed hidden directory, data hidden in a PNG (binwalk/strings), Hydra FTP brute force, Brainfuck-decoded SSH creds, hidden-file credential leak, sudo vi CVE-2019-14287 to root |
+| [Lookup](Web-Exploitation/Lookup/walkthrough.md) | Easy | Login username-enumeration oracle (ffuf) + Hydra brute, elFinder 2.1.47 RCE (CVE-2019-9194), `pwm` SUID PATH-hijack leaks a password list, SSH brute to user, sudo `look` arbitrary file read to root |
 
 ## CVE and Remote Code Execution
 Rooms built around a specific named vulnerability leading to remote code execution.
