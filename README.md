@@ -55,6 +55,7 @@ Rooms built around a specific named vulnerability leading to remote code executi
 | [Simple CTF](CVE-and-RCE/Simple%20CTF/walkthrough.md) | Easy | CMS Made Simple SQL injection, CVE-2019-9053, sudo vim privilege escalation |
 | [Tomghost](CVE-and-RCE/Tomghost/walkthrough.md) | Easy | Apache Tomcat AJP "Ghostcat", CVE-2020-1938, file read to SSH creds, sudo zip privilege escalation |
 | [Billing](CVE-and-RCE/Billing/walkthrough.md) | Easy | MagnusBilling unauthenticated command injection, CVE-2023-30258, sudo fail2ban-client privilege escalation |
+| [Publisher](CVE-and-RCE/Publisher/walkthrough.md) | Easy | SPIP 4.2.0 unauthenticated RCE, CVE-2023-27372, SSH key pivot, AppArmor ash breakout via dynamic linker, SUID run_container privilege escalation |
 
 ## Steganography
 Rooms where data hidden inside files is a core step in the attack chain.
