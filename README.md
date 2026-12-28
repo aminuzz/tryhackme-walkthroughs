@@ -93,6 +93,7 @@ Enumeration-heavy rooms and drills in core Linux skills.
 | [Basic Pentesting](Enumeration-and-Linux-Fundamentals/Basic%20Pentesting/walkthrough.md) | Easy | Service enumeration, SMB, SSH private-key cracking with ssh2john |
 | [Bounty Hunter](Enumeration-and-Linux-Fundamentals/Bounty%20Hunter/walkthrough.md) | Easy | FTP enumeration, login bypass, sudo python privilege escalation |
 | [Ninja Skills](Enumeration-and-Linux-Fundamentals/Ninja%20Skills/walkthrough.md) | Easy | Linux file-system enumeration with find, grep, and hashing |
+| [Kenobi](Enumeration-and-Linux-Fundamentals/Kenobi/walkthrough.md) | Easy | SMB/NFS/FTP service enumeration, ProFTPd 1.3.5 mod_copy (CVE-2015-3306) to stage SSH key, NFS export mount to retrieve it, SUID `menu` PATH hijack to root |
 
 ## Password and Hash Cracking
 Rooms focused on identifying and cracking hashes.
