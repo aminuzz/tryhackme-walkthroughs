@@ -44,6 +44,7 @@ Rooms where the foothold comes through a web application: file-upload bypasses, 
 | [Lookup](Web-Exploitation/Lookup/walkthrough.md) | Easy | Login username-enumeration oracle (ffuf) + Hydra brute, elFinder 2.1.47 RCE (CVE-2019-9194), `pwm` SUID PATH-hijack leaks a password list, SSH brute to user, sudo `look` arbitrary file read to root |
 | [Blog](Web-Exploitation/Blog/walkthrough.md) | Medium | WordPress 5.0, XML-RPC credential brute force, image-crop metadata RCE (CVE-2019-8942/8943) via Metasploit, custom SUID `checker` binary reversed in Ghidra (env-var gate) to root |
 | [Vulnversity](Web-Exploitation/Vulnversity/walkthrough.md) | Easy | File-upload extension-filter bypass (`.phtml`) via Burp Intruder to reverse shell, SUID `systemctl` GTFOBins service abuse to root |
+| [The Cod Caper](Web-Exploitation/The%20Cod%20Caper/walkthrough.md) | Easy | SQLi on admin login (sqlmap), command-execution page to reverse shell, SSH key pivot, ret2text buffer overflow on a SUID binary (pwndbg/pwntools) leaks root hash to root |
 
 ## CVE and Remote Code Execution
 Rooms built around a specific named vulnerability leading to remote code execution.
