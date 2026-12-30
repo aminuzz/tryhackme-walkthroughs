@@ -67,6 +67,7 @@ Rooms where data hidden inside files is a core step in the attack chain.
 |------|------------|----------------|
 | [UA High School](Steganography/UA%20High%20School/walkthrough.md) | Easy | Recursive enumeration, command-injection web shell, file-signature repair, steghide, eval sudo-script privilege escalation |
 | [Madness](Steganography/Madness/walkthrough.md) | Easy | File-signature repair, steghide, GNU Screen 4.5.0 SUID privilege escalation |
+| [Lian_Yu](Steganography/Lian_Yu/walkthrough.md) | Easy | Recursive web enumeration, Base58-decoded FTP password, StegSeek on a JPG to recover an SSH password, sudo `pkexec` privilege escalation |
 | [Agent Sudo](Steganography/Agent%20Sudo/walkthrough.md) | Easy | FTP enumeration, steghide, sudo bypass CVE-2019-14287 |
 | [Brooklyn Nine Nine](Steganography/Brooklyn%20Nine%20Nine/walkthrough.md) | Easy | Anonymous FTP, steghide, Hydra SSH brute force, sudo privilege escalation |
 
